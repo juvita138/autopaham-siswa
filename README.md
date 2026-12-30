@@ -45,5 +45,6 @@ Aplikasi Android untuk siswa SMA Dirgantara (AUTO PAHAM): login dengan NIS, meli
 ## Catatan
 
 - Login memakai NIS dan password. Backend dan database MySQL `autopaham` harus menyala; akun Firebase dibuat otomatis saat login pertama kali.
+- Untuk mencoba dengan data contoh, jalankan `php artisan db:seed --force` di repo backend lalu login dengan NIS `240799` dan password bebas minimal 6 karakter.
 - Notifikasi tugas dan nilai memakai Firebase Cloud Messaging (topik `role_siswa`).
 - Folder `build/` dan `.dart_tool/` tidak disertakan di repo; keduanya dibuat otomatis oleh Flutter.
